@@ -1,0 +1,9 @@
+{
+  "name": "agent-ideation",
+  "description": "Six-step guided workflow that takes a repetitive task and turns it into a validated, runnable semi-autonomous AI workflow. Built for the AI Agents Bootcamp.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AI Agents Bootcamp"
+  },
+  "keywords": ["ideation", "workflow", "agent-design", "bootcamp", "education"]
+}

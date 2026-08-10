@@ -1,0 +1,15 @@
+{
+  "name": "ai-agents-bootcamp",
+  "description": "Plugins for AI Agents Bootcamp participants",
+  "owner": {
+    "name": "AI Agents Bootcamp"
+  },
+  "plugins": [
+    {
+      "name": "agent-ideation",
+      "description": "Guided six-step workflow for designing semi-autonomous AI agents: problem framing, assumption challenging, solution generation, selection, experiment design, and skill generation.",
+      "source": "./plugins/agent-ideation",
+      "category": "productivity"
+    }
+  ]
+}
