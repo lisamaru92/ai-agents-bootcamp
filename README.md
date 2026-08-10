@@ -88,7 +88,7 @@ rm -rf ~/.claude/plugins/cache
 
 を実行し、Claude Code を再起動してから再インストールしてください。
 
-## 講師向けメモ
+## メモ
 
 - ステップの本文は `plugins/agent-ideation/skills/agent-ideation/references/` にあります。カリキュラム変更はここを編集してください。
 - 進行制御と教育方針は `SKILL.md` 本体にあります。
